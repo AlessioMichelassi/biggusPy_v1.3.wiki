@@ -1,0 +1,7 @@
+BiggusPy, the Python framework for creating visual programming tools, has a funny name that might remind you of Monty Python's Life of Brian. In one of the movie's most memorable scenes, Brian is brought before a Roman centurion named Claudius Maximus, and tries to convince him that he's not a rebel, but the son of a Roman. When he mentions the name of his father, the centurions can't help but burst into laughter, because it's Biggus Dickus, a ridiculous name that sets off a series of hilarious puns and jokes.
+
+The name BiggusPy is a nod to this iconic scene, and also reflects the program's goal of making programming more accessible and fun. It's not just a serious tool for serious work, but also a playful and creative way of expressing ideas and solving problems.
+
+So, next time you use BiggusPy, remember that it's not just a clever name, but also a tribute to the irreverent spirit of Monty Python and the power of humor to inspire and innovate.
+
+That's a fun analogy! It's true that as programmers, we create something new and unique every time we write code, and in a way, it becomes a part of us. And just like Brian, who ultimately becomes a leader and inspiration to his fellow man, our code has the potential to make a positive impact on the world and those who use it. So let's continue to create and build with passion and purpose, just like Brian and his quest for freedom and individuality.
