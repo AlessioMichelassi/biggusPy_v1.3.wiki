@@ -1,4 +1,4 @@
-![](Release/imageForWiki/scratchONode!.png)
+![](https://github.com/AlessioMichelassi/biggusPy_v1.3/blob/10a53ee39106177d93b676bc48053caf28241ed6/Release/imageForWiki/scratchONode!.png)
 
 ITA:
 ScratchO è un editor di nodi per BiggusPy, che ti consente di creare i tuoi nodi personalizzati per BiggusPy. Puoi utilizzare ScratchO per creare nodi per qualsiasi scopo, ad esempio per accedere a un'API, manipolare dati o eseguire un calcolo personalizzato.
