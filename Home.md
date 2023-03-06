@@ -8,7 +8,7 @@ ENG:
 BiggusPy is a node editor that allows you to program visually using an intuitive graphics interface. Each node is like a python statement, such as a variable, string or a print command, which can be connected to other nodes to create a data stream and a series of operations.
 For example, by connecting a string to the print node, you can print the famous phrase "Hello World" on the screen.
 
-![biggusPy](https://user-images.githubusercontent.com/59560406/212428865-288e6843-923e-41ff-b55b-65ede0b39aea.png)
+![](https://github.com/AlessioMichelassi/biggusPy_v1.3/blob/5c16bffa1ddbcda06f752197681991f345192489/Release/imageForWiki/biggusPy1_3.png)
 
 ITA:
 Il programma è ancora in fase embrionale ma è già possibile effettuare alcune operazioni base come collegare, scollegare, cancellare o salvare un progetto e aprire un progetto. BiggusPy è in grado d'interpretare il codice python scritto in modo tradizionale e creare una struttura di nodi corrispondente, rendendo la transizione dalla programmazione testuale alla programmazione visiva più semplice e l'obbiettivo è quello di poter esportare il progetto sviluppato in BiggusPy in un codice python tradizionale per la condivisione o la distribuzione, ma anche creare un programma che permetta di fare a chi non ha le basi di programmazione di poter costruire qualcosa. L'idea
