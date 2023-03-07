@@ -1,1 +1,2 @@
+![](https://github.com/AlessioMichelassi/biggusPy_v1.3/blob/218788cc5e08eef5fba0c9118953e96fc89eee78/Release/imageForWiki/fromCodeToNode.gif)
 CodeToNode is a feature in BiggusPy that allows you to create a node graph from your Python code. By parsing your code, CodeToNode can recognize variables, functions, and other elements and create corresponding nodes in the graph. This makes it easier to visualize and understand the structure of your code. With CodeToNode, you can quickly create a node graph for any Python code and modify it as needed to better fit your needs.
